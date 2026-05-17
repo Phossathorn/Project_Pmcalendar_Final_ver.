@@ -1,0 +1,448 @@
+@import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700&display=swap');
+
+:root {
+    --ink: #14213d;
+    --ink-soft: #6b7280;
+    --line: #d1d5db;
+    --paper: #ffffff;
+    --bg-a: #f3f4f6;
+    --bg-b: #e5e7eb;
+    --brand: #b91c1c;
+    --brand-2: #7f1d1d;
+    --danger: #dc2626;
+    --shadow: 0 14px 28px rgba(17, 24, 39, 0.12);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Sarabun", "Trebuchet MS", Tahoma, sans-serif;
+    color: var(--ink);
+    background:
+        radial-gradient(circle at 10% 10%, rgba(185, 28, 28, 0.14) 0, rgba(185, 28, 28, 0) 32%),
+        radial-gradient(circle at 90% 88%, rgba(107, 114, 128, 0.16) 0, rgba(107, 114, 128, 0) 34%),
+        linear-gradient(160deg, var(--bg-a), var(--bg-b));
+    min-height: 100vh;
+}
+
+.bg-shape {
+    position: fixed;
+    z-index: -1;
+    border-radius: 50%;
+    filter: blur(8px);
+}
+
+.shape-a {
+    width: 340px;
+    height: 340px;
+    top: -110px;
+    left: -90px;
+    background: rgba(185, 28, 28, 0.2);
+}
+
+.shape-b {
+    width: 280px;
+    height: 280px;
+    right: -70px;
+    bottom: -80px;
+    background: rgba(107, 114, 128, 0.2);
+}
+
+.page {
+    width: 100%;
+}
+
+.page-shell {
+    display: grid;
+    grid-template-columns: 272px minmax(0, 1fr);
+    min-height: 100vh;
+}
+
+.sidebar {
+    position: sticky;
+    top: 0;
+    background: linear-gradient(180deg, #fffefe, #f8fafc 58%, #f3f4f6);
+    border: 1px solid #d1d5db;
+    border-radius: 0 18px 18px 0;
+    border-left: 0;
+    min-height: 100vh;
+    padding: 1rem 0.8rem;
+    box-shadow: 0 14px 26px rgba(17, 24, 39, 0.14);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: linear-gradient(180deg, #b91c1c, #991b1b, #7f1d1d);
+}
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0 0.35rem;
+}
+
+.sidebar-brand strong {
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    font-size: 1.04rem;
+    font-weight: 800;
+    color: #7f1d1d;
+}
+
+.brand-badge {
+    min-width: 34px;
+    height: 24px;
+    border-radius: 999px;
+    display: grid;
+    place-items: center;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: #7f1d1d;
+    background: rgba(185, 28, 28, 0.12);
+    border: 1px solid rgba(185, 28, 28, 0.35);
+}
+
+.sidebar-divider {
+    margin: 0.82rem 0.3rem 0.68rem;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.sidebar-nav {
+    display: grid;
+    gap: 0.38rem;
+}
+
+.sub-link {
+    display: block;
+    border-radius: 7px;
+    border-left: 2px solid transparent;
+    padding: 0.34rem 0.56rem;
+    text-decoration: none;
+    color: #475467;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.sub-link:hover {
+    color: #111827;
+    border-left-color: #b91c1c;
+    background: rgba(185, 28, 28, 0.1);
+}
+
+.sub-link.active {
+    color: #7f1d1d;
+    border-left-color: #991b1b;
+    background: rgba(185, 28, 28, 0.16);
+}
+
+.account-card {
+    margin-top: auto;
+    display: grid;
+    grid-template-columns: 42px minmax(0, 1fr) auto;
+    gap: 0.55rem;
+    align-items: center;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: #ffffff;
+    padding: 0.5rem;
+}
+
+.account-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+    color: #7f1d1d;
+    background: rgba(185, 28, 28, 0.12);
+    border: 1px solid rgba(185, 28, 28, 0.3);
+    overflow: hidden;
+}
+
+.account-avatar.has-image {
+    background: #f3f4f6;
+    border-color: #d1d5db;
+}
+
+.account-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.account-meta strong {
+    display: block;
+    color: #1f2937;
+    font-size: 0.95rem;
+}
+
+.account-meta span {
+    color: #6b7280;
+    font-size: 0.82rem;
+}
+
+.account-menu {
+    position: relative;
+}
+
+.account-menu summary {
+    list-style: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    font-weight: 700;
+    color: #6b7280;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+}
+
+.account-menu summary::-webkit-details-marker {
+    display: none;
+}
+
+.account-dropdown {
+    position: absolute;
+    right: 0;
+    bottom: 36px;
+    min-width: 170px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow: 0 12px 24px rgba(17, 24, 39, 0.16);
+    padding: 0.3rem;
+    display: grid;
+    gap: 0.2rem;
+}
+
+.account-dropdown a {
+    color: #1f2937;
+    text-decoration: none;
+    border-radius: 8px;
+    padding: 0.38rem 0.52rem;
+    font-size: 0.92rem;
+}
+
+.account-dropdown a:hover {
+    background: #f3f4f6;
+}
+
+.account-dropdown a.danger {
+    color: #b42318;
+}
+
+.content-area {
+    min-width: 0;
+    padding: 1.1rem 1.2rem 1.4rem;
+}
+
+.hero {
+    border-radius: 20px;
+    padding: 1.45rem 1.5rem;
+    color: #ffffff;
+    background: linear-gradient(130deg, #b91c1c 0%, #991b1b 52%, #7f1d1d 100%);
+    box-shadow: var(--shadow);
+    margin-bottom: 1rem;
+}
+
+.eyebrow {
+    margin: 0;
+    opacity: 0.88;
+    letter-spacing: 0.08em;
+    font-size: 0.76rem;
+    font-weight: 600;
+}
+
+.hero h1 {
+    margin: 0.28rem 0 0.15rem;
+    font-size: clamp(1.45rem, 3.1vw, 2.1rem);
+}
+
+.hero .sub {
+    margin: 0;
+    opacity: 0.95;
+}
+
+.panel {
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 0.95rem;
+    box-shadow: 0 8px 20px rgba(20, 33, 61, 0.08);
+}
+
+.panel.msg {
+    margin-bottom: 0.8rem;
+    border-color: #86efac;
+    background: #ecfdf5;
+    color: #166534;
+}
+
+.panel.err {
+    margin-bottom: 0.8rem;
+    border-color: #fecaca;
+    background: #fef2f2;
+    color: #991b1b;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 330px minmax(0, 1fr);
+    gap: 0.8rem;
+    align-items: start;
+}
+
+h2 {
+    margin: 0 0 0.4rem;
+    font-size: 1.05rem;
+}
+
+.note {
+    margin: 0 0 0.7rem;
+    color: var(--ink-soft);
+    font-size: 0.88rem;
+}
+
+label {
+    display: block;
+    margin: 0.62rem 0 0.26rem;
+    color: var(--ink-soft);
+    font-size: 0.84rem;
+    font-weight: 600;
+}
+
+input,
+select {
+    width: 100%;
+    border: 1px solid #cad4ea;
+    border-radius: 11px;
+    padding: 0.52rem 0.62rem;
+    font: inherit;
+    color: var(--ink);
+    background: #ffffff;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #ef4444;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.2);
+}
+
+button {
+    border: 0;
+    color: #ffffff;
+    background: linear-gradient(135deg, var(--brand), var(--brand-2));
+    border-radius: 11px;
+    padding: 0.5rem 0.8rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button.danger {
+    background: linear-gradient(135deg, var(--danger), #991b1b);
+}
+
+button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.create-form button {
+    margin-top: 0.7rem;
+}
+
+.table-wrap {
+    overflow: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 760px;
+}
+
+th,
+td {
+    border-bottom: 1px solid #e5e7eb;
+    padding: 0.55rem 0.45rem;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    color: #334155;
+    font-weight: 700;
+    font-size: 0.85rem;
+}
+
+td {
+    font-size: 0.9rem;
+}
+
+.small {
+    color: var(--ink-soft);
+    font-size: 0.78rem;
+}
+
+.role-chip {
+    display: inline-block;
+    border-radius: 999px;
+    padding: 0.18rem 0.55rem;
+    border: 1px solid #cad4ea;
+    background: #f8fafc;
+    font-weight: 600;
+}
+
+.inline-form {
+    display: grid;
+    grid-template-columns: minmax(170px, 1fr) minmax(120px, 1fr) auto;
+    gap: 0.45rem;
+    align-items: center;
+}
+
+@media (max-width: 980px) {
+    .page {
+        width: 95vw;
+        margin: 1rem auto;
+    }
+
+    .page-shell {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        gap: 0.8rem;
+    }
+
+    .sidebar {
+        position: static;
+        min-height: auto;
+        border-radius: 14px;
+        border-left: 1px solid rgba(148, 163, 184, 0.28);
+        padding: 0.82rem;
+    }
+
+    .content-area {
+        padding: 0;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}

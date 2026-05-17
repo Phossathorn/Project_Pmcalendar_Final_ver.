@@ -1,0 +1,25 @@
+{
+    "users": [
+        {
+            "username": "admin",
+            "password_hash": "$2y$10$nH6rIN15fx5I71DrEN0zyuT95c7uGgcJmr/MbOr.x2HH627caxWCC",
+            "role": "admin",
+            "display_name": "Phossathorn",
+            "avatar_url": "uploads/avatars/admin_3e7e333456f95134.jpg"
+        },
+        {
+            "username": "manager",
+            "password_hash": "$2y$10$qydkr9QdK3.eGELROfCYB.Z4yh.3lPbdR8sTwDavwpXusVbzMO7jW",
+            "role": "Manager",
+            "display_name": "",
+            "avatar_url": ""
+        },
+        {
+            "username": "tech01",
+            "password_hash": "$2y$10$bQZ8um/GQu1FjswZ5WGZE.SYBs30XTVtbnYUHu.l/74MeMrAiYI.q",
+            "role": "Technician",
+            "display_name": "ช่าง1",
+            "avatar_url": ""
+        }
+    ]
+}

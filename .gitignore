@@ -1,0 +1,7 @@
+# Runtime
+storage/logs/
+storage/uploads/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,58 @@
+USE db_pmmachine;
+
+INSERT INTO pmcalenda
+(
+  machine_code,
+  machine_name,
+  area,
+  technician,
+  priority_level,
+  maintenance_cycle
+)
+VALUES
+('MC0001','Conveyor Chassis Line 01','Area A','Tech A','A','6M'),
+('MC0002','Conveyor Chassis Line 02','Area A','Tech A','A','6M'),
+('MC0003','Conveyor Chassis Line 03','Area A','Tech A','B','6M'),
+('MC0004','Filling Machine Coolant 01','Area A','Tech A','B','6M'),
+('MC0005','Filling Machine Combine 02','Area A','Tech A','B','6M'),
+('MC0006','Roller Test Machine 01','Area B','Tech B','AA','6M'),
+('MC0007','Roller Test Machine 02','Area B','Tech B','AA','6M'),
+('MC0008','Hoist Crane Overhead 2T 01','Area C','Tech C','AA','1Y'),
+('MC0009','Hoist Crane Overhead 2T 02','Area C','Tech C','AA','1Y'),
+('MC0010','Hoist Crane Monorail 3T 01','Area C','Tech C','AA','1Y'),
+('MC0011','Hoist Crane Monorail 3T 02','Area C','Tech C','AA','1Y'),
+('MC0012','Monorail Hoist 1T 01','Area B','Tech C','A','6M'),
+('MC0013','Monorail Hoist 1T 02','Area B','Tech C','A','6M'),
+('MC0014','Stud Welding Auto Feeder 01','Area B','Tech D','B','6M'),
+('MC0015','Stud Welding Auto Feeder 02','Area B','Tech D','B','6M'),
+('MC0016','Supply Fan Truck Cab Booth 01','Area B','Tech D','AA','1Y'),
+('MC0017','Supply Fan Truck Cab Booth 02','Area B','Tech D','AA','1Y'),
+('MC0018','Supply Fan Plastic Booth 01','Area B','Tech D','A','1Y'),
+('MC0019','Supply Fan Plastic Booth 02','Area B','Tech D','A','1Y'),
+('MC0020','CNC Drill Station 01','Area A','Tech E','A','3M'),
+('MC0021','CNC Drill Station 02','Area A','Tech E','A','3M'),
+('MC0022','Hydraulic Press 100T 01','Area A','Tech E','AA','3M'),
+('MC0023','Hydraulic Press 100T 02','Area A','Tech E','AA','3M'),
+('MC0024','Cooling Tower Unit 01','Area C','Tech F','A','1Y'),
+('MC0025','Cooling Tower Unit 02','Area C','Tech F','A','1Y'),
+('MC0026','Air Compressor 75kW 01','Area C','Tech F','AA','1M'),
+('MC0027','Air Compressor 75kW 02','Area C','Tech F','AA','1M'),
+('MC0028','Packaging Conveyor 01','Area A','Tech A','B','3M'),
+('MC0029','Packaging Conveyor 02','Area A','Tech A','B','3M'),
+('MC0030','Final Check Conveyor 01','Area B','Tech B','A','3M'),
+('MC0031','Final Check Conveyor 02','Area B','Tech B','A','3M'),
+('MC0032','Boiler Feed Pump 01','Area C','Tech F','AA','1M'),
+('MC0033','Boiler Feed Pump 02','Area C','Tech F','AA','1M'),
+('MC0034','Paint Booth Exhaust Fan 01','Area B','Tech D','AA','6M'),
+('MC0035','Paint Booth Exhaust Fan 02','Area B','Tech D','AA','6M'),
+('MC0036','Assembly Lift Station 01','Area A','Tech E','A','6M'),
+('MC0037','Assembly Lift Station 02','Area A','Tech E','A','6M'),
+('MC0038','Transfer Crane 5T 01','Area C','Tech C','AA','1Y'),
+('MC0039','Transfer Crane 5T 02','Area C','Tech C','AA','1Y'),
+('MC0040','Utility Blower 01','Area B','Tech D','B','6M')
+ON DUPLICATE KEY UPDATE
+  machine_name = VALUES(machine_name),
+  area = VALUES(area),
+  technician = VALUES(technician),
+  priority_level = VALUES(priority_level),
+  maintenance_cycle = VALUES(maintenance_cycle);

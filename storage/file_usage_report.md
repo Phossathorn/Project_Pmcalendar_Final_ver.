@@ -1,0 +1,90 @@
+﻿# File Usage Report
+
+Generated: 2026-04-26 17:10:22
+
+- config\migration_finalize_split_tables.sql
+  - referenced_by: (none)
+- config\migration_monthly_plan.sql
+  - referenced_by: (none)
+- config\migration_normalized_pm_schema.sql
+  - referenced_by: (none)
+- config\migration_split_tables.sql
+  - referenced_by: (none)
+- config\seed_masterplan_from_excel_reference.sql
+  - referenced_by: (none)
+- database\db_pmmachine (2).sql
+  - referenced_by: (none)
+- database\db_pmmachine_export.sql
+  - referenced_by: (none)
+- database\ERD_NOTES.md
+  - referenced_by: (none)
+- public\account.php
+  - referenced_by: public\includes\sidebar.php
+- public\activity_log.php
+  - referenced_by: public\includes\sidebar.php
+- public\assets\css\account.css
+  - referenced_by: public\account.php
+- public\assets\css\calenda.css
+  - referenced_by: public\activity_log.php, public\calenda.php, public\cancel_requests.php, public\pm_calendar.php, public\pm_calendar_trial.php, public\pm_record.php, public\pm_record_machine_detail.php
+- public\assets\css\dashboard.css
+  - referenced_by: public\dashboard.php
+- public\assets\css\pm_task.css
+  - referenced_by: public\pm_task.php
+- public\assets\css\style.css
+  - referenced_by: public\index.php
+- public\assets\css\user_management.css
+  - referenced_by: public\user_management.php
+- public\assets\js\app.js
+  - referenced_by: public\index.php
+- public\calenda.php
+  - referenced_by: public\includes\sidebar.php
+- public\cancel_requests.php
+  - referenced_by: public\includes\sidebar.php, public\pm_record.php
+- public\dashboard.php
+  - referenced_by: public\account.php, public\activity_log.php, public\cancel_requests.php, public\includes\sidebar.php, public\index.php, public\user_management.php
+- public\er_diagram.php
+  - referenced_by: (none)
+- public\export_schema_excel.php
+  - referenced_by: public\er_diagram.php
+- public\includes\sidebar.php
+  - referenced_by: public\account.php, public\activity_log.php, public\calenda.php, public\cancel_requests.php, public\dashboard.php, public\pm_calendar.php, public\pm_calendar_trial.php, public\pm_record.php, public\pm_record_machine_detail.php, public\pm_task.php, public\user_management.php
+- public\index.php
+  - referenced_by: public\account.php, public\activity_log.php, public\calenda.php, public\cancel_requests.php, public\dashboard.php, public\er_diagram.php, public\export_schema_excel.php, public\includes\sidebar.php, public\pm_calendar.php, public\pm_calendar_trial.php, public\pm_record.php, public\pm_record_machine_detail.php, public\pm_task.php, public\user_management.php
+- public\pm_calendar.php
+  - referenced_by: public\dashboard.php, public\includes\sidebar.php, public\index.php, public\pm_calendar_trial.php, public\pm_task.php, src\seed_pm_calendar.php
+- public\pm_calendar_trial.php
+  - referenced_by: (none)
+- public\pm_record.php
+  - referenced_by: public\cancel_requests.php, public\includes\sidebar.php, public\pm_record_machine_detail.php, public\pm_task.php
+- public\pm_record_machine_detail.php
+  - referenced_by: public\pm_record.php
+- public\pm_task.php
+  - referenced_by: public\cancel_requests.php, public\pm_calendar.php, public\pm_calendar_trial.php, public\pm_record_machine_detail.php
+- public\uploads\avatars\admin_3e7e333456f95134.jpg
+  - referenced_by: storage\users.json
+- public\user_management.php
+  - referenced_by: public\includes\sidebar.php
+- README.md
+  - referenced_by: (none)
+- src\AuditLogger.php
+  - referenced_by: public\activity_log.php, public\index.php, public\pm_task.php
+- src\backfill_pm_records.sql
+  - referenced_by: (none)
+- src\fix_technicians.php
+  - referenced_by: (none)
+- src\import_book2.php
+  - referenced_by: (none)
+- src\import_book2.ps1
+  - referenced_by: (none)
+- src\seed_2026_april_records.php
+  - referenced_by: (none)
+- src\seed_2026_q1_records.php
+  - referenced_by: (none)
+- src\seed_pm_calendar.php
+  - referenced_by: (none)
+- src\UserStore.php
+  - referenced_by: public\account.php, public\activity_log.php, public\calenda.php, public\cancel_requests.php, public\dashboard.php, public\index.php, public\pm_calendar.php, public\pm_calendar_trial.php, public\pm_record.php, public\pm_record_machine_detail.php, public\pm_task.php, public\user_management.php
+- storage\mc_description_map.tsv
+  - referenced_by: (none)
+- storage\users.json
+  - referenced_by: src\UserStore.php
